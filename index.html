@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON ÉLITE — Boutique en Ligne</title>
+
+  <!-- Google Fonts : Cormorant Garant (titres) + DM Sans (corps) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Feuille de styles externe -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       EN-TÊTE / NAVIGATION
+  ============================================================ -->
+  <header id="site-header">
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">Maison<span>·</span>Élite</a>
+
+        <ul class="nav-links">
+          <li><a href="#produits">Collections</a></li>
+          <li><a href="#produits">Nouveautés</a></li>
+          <li><a href="#cta">À Propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+          <button aria-label="Rechercher">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <button aria-label="Mon compte">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <button class="cart-btn" aria-label="Panier">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="cart-badge">3</span>
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Menu mobile">
+    <a href="#produits" class="mobile-link">Collections</a>
+    <a href="#produits" class="mobile-link">Nouveautés</a>
+    <a href="#cta"      class="mobile-link">À Propos</a>
+    <a href="#contact"  class="mobile-link">Contact</a>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-visual-inner">
+        <p class="hero-placeholder-text">Luxe<br/>& Style</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-eyebrow">
+          <span class="gold-line"></span>
+          Nouvelle Collection 2025
+          <span class="gold-line"></span>
+        </p>
+        <h1 class="hero-title">L'élégance<br /><em>redéfinie</em></h1>
+        <p class="hero-subtitle">
+          Des pièces soigneusement sélectionnées pour ceux qui exigent
+          le meilleur. Qualité artisanale, design intemporel.
+        </p>
+        <div class="hero-cta">
+          <a href="#produits" class="btn-primary">
+            Explorer la boutique
+            <svg class="icon" style="width:16px;height:16px" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#cta" class="btn-ghost">Notre histoire</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       BANDEAU MARQUES
+  ============================================================ -->
+  <section class="brands" aria-label="Marques partenaires">
+    <div class="brands-track" aria-hidden="true">
+      <span class="brand-item">Maison Élite</span><span class="brand-item">·</span>
+      <span class="brand-item">Atelier Lumière</span><span class="brand-item">·</span>
+      <span class="brand-item">Studio Noir</span><span class="brand-item">·</span>
+      <span class="brand-item">Belvédère Paris</span><span class="brand-item">·</span>
+      <span class="brand-item">Origine Craft</span><span class="brand-item">·</span>
+      <span class="brand-item">Terrace Label</span><span class="brand-item">·</span>
+      <!-- Copie pour boucle infinie -->
+      <span class="brand-item">Maison Élite</span><span class="brand-item">·</span>
+      <span class="brand-item">Atelier Lumière</span><span class="brand-item">·</span>
+      <span class="brand-item">Studio Noir</span><span class="brand-item">·</span>
+      <span class="brand-item">Belvédère Paris</span><span class="brand-item">·</span>
+      <span class="brand-item">Origine Craft</span><span class="brand-item">·</span>
+      <span class="brand-item">Terrace Label</span><span class="brand-item">·</span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION PRODUITS
+  ============================================================ -->
+  <section class="products" id="produits">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <p class="section-eyebrow">— Sélection de la semaine —</p>
+        <h2 class="section-title">Nos <em>coups de cœur</em></h2>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Produit 1 : Sac Cuir Milano -->
+        <article class="product-card reveal">
+          <span class="badge">Nouveau</span>
+          <div class="product-img">
+            <div class="product-img-inner">
+              <svg class="product-illustration" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bg1a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1028"/><stop offset="100%" stop-color="#2d1e42"/></linearGradient>
+                  <linearGradient id="bag-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7b4e28"/><stop offset="55%" stop-color="#5c3418"/><stop offset="100%" stop-color="#3d2210"/></linearGradient>
+                  <linearGradient id="bag-flap" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8a5930"/><stop offset="100%" stop-color="#6b4220"/></linearGradient>
+                  <linearGradient id="gold-hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8cc7a"/><stop offset="100%" stop-color="#b8922a"/></linearGradient>
+                  <radialGradient id="sheen" cx="30%" cy="25%" r="60%"><stop offset="0%" stop-color="rgba(255,220,150,0.18)"/><stop offset="100%" stop-color="rgba(0,0,0,0)"/></radialGradient>
+                  <filter id="shadow1"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity="0.65"/></filter>
+                </defs>
+                <rect width="300" height="400" fill="url(#bg1a)"/>
+                <ellipse cx="150" cy="180" rx="130" ry="120" fill="rgba(201,162,89,0.06)"/>
+                <path d="M100 155 Q100 100 150 100 Q200 100 200 155" fill="none" stroke="url(#bag-flap)" stroke-width="14" stroke-linecap="round"/>
+                <path d="M100 155 Q100 100 150 100 Q200 100 200 155" fill="none" stroke="rgba(255,200,100,0.12)" stroke-width="4" stroke-linecap="round"/>
+                <path d="M108 152 Q108 108 150 108 Q192 108 192 152" fill="none" stroke="rgba(255,220,130,0.25)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+                <rect x="60" y="155" width="180" height="155" rx="8" fill="url(#bag-body)" filter="url(#shadow1)"/>
+                <rect x="60" y="155" width="180" height="155" rx="8" fill="url(#sheen)"/>
+                <path d="M60 155 Q60 220 150 230 Q240 220 240 155 Z" fill="url(#bag-flap)"/>
+                <path d="M60 155 Q60 220 150 230 Q240 220 240 155 Z" fill="url(#sheen)" opacity="0.5"/>
+                <path d="M70 160 Q70 215 150 224 Q230 215 230 160" fill="none" stroke="rgba(255,220,130,0.3)" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <rect x="132" y="216" width="36" height="22" rx="4" fill="url(#gold-hw)"/>
+                <rect x="136" y="220" width="28" height="14" rx="2" fill="rgba(0,0,0,0.2)"/>
+                <rect x="144" y="224" width="12" height="6" rx="1" fill="url(#gold-hw)"/>
+                <rect x="133" y="217" width="16" height="4" rx="1" fill="rgba(255,240,180,0.45)"/>
+                <line x1="60" y1="218" x2="240" y2="218" stroke="rgba(0,0,0,0.4)" stroke-width="1"/>
+                <pattern id="ptx" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="0.6" fill="rgba(0,0,0,0.15)"/></pattern>
+                <rect x="60" y="218" width="180" height="92" fill="url(#ptx)" opacity="0.6"/>
+                <circle cx="82" cy="305" r="6" fill="url(#gold-hw)"/>
+                <circle cx="218" cy="305" r="6" fill="url(#gold-hw)"/>
+                <ellipse cx="150" cy="340" rx="90" ry="12" fill="rgba(0,0,0,0.45)"/>
+                <rect x="112" y="348" width="76" height="22" rx="3" fill="rgba(255,255,255,0.06)" stroke="rgba(201,162,89,0.3)" stroke-width="1"/>
+                <text x="150" y="363" text-anchor="middle" font-family="Georgia,serif" font-size="8" font-style="italic" fill="rgba(201,162,89,0.7)" letter-spacing="2">MILANO</text>
+              </svg>
+            </div>
+            <div class="product-overlay"><button class="overlay-btn">Aperçu rapide</button></div>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Maroquinerie</p>
+            <h3 class="product-name">Sac Cuir Milano</h3>
+            <div class="product-rating" aria-label="Note: 5 sur 5">
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <span class="rating-count">(128)</span>
+            </div>
+            <p class="product-desc">Cuir pleine fleur tanné végétalement. Doublure en soie naturelle. Bandoulière réglable incluse.</p>
+            <div class="product-footer">
+              <p class="product-price">189 600 <small style="font-size:0.65em;opacity:0.7">FCFA</small></p>
+              <button class="btn-buy">Acheter maintenant <svg style="width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 2 : Montre Atelier VI -->
+        <article class="product-card reveal">
+          <span class="badge badge-sale">−20%</span>
+          <div class="product-img">
+            <div class="product-img-inner">
+              <svg class="product-illustration" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bg2a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#081820"/><stop offset="100%" stop-color="#0d2a20"/></linearGradient>
+                  <radialGradient id="dial" cx="50%" cy="45%" r="50%"><stop offset="0%" stop-color="#1a2e38"/><stop offset="100%" stop-color="#0a1820"/></radialGradient>
+                  <linearGradient id="case-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#d0d8e0"/><stop offset="40%" stop-color="#a8b0b8"/><stop offset="100%" stop-color="#606870"/></linearGradient>
+                  <linearGradient id="bracelet-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c0c8d0"/><stop offset="100%" stop-color="#889098"/></linearGradient>
+                  <radialGradient id="glass-sheen" cx="35%" cy="30%" r="55%"><stop offset="0%" stop-color="rgba(255,255,255,0.22)"/><stop offset="100%" stop-color="rgba(255,255,255,0)"/></radialGradient>
+                  <filter id="watch-shadow"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#000" flood-opacity="0.7"/></filter>
+                </defs>
+                <rect width="300" height="400" fill="url(#bg2a)"/>
+                <ellipse cx="150" cy="200" rx="140" ry="130" fill="rgba(30,180,160,0.05)"/>
+                <rect x="118" y="75" width="64" height="88" rx="6" fill="url(#bracelet-top)" filter="url(#watch-shadow)"/>
+                <rect x="122" y="78" width="56" height="82" rx="4" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                <line x1="118" y1="97" x2="182" y2="97" stroke="rgba(0,0,0,0.2)" stroke-width="1.5"/>
+                <line x1="118" y1="117" x2="182" y2="117" stroke="rgba(0,0,0,0.2)" stroke-width="1.5"/>
+                <line x1="118" y1="137" x2="182" y2="137" stroke="rgba(0,0,0,0.2)" stroke-width="1.5"/>
+                <circle cx="150" cy="200" r="82" fill="url(#case-grad)" filter="url(#watch-shadow)"/>
+                <circle cx="150" cy="200" r="78" fill="#7a8290"/>
+                <circle cx="150" cy="200" r="74" fill="url(#case-grad)"/>
+                <g stroke="rgba(255,255,255,0.5)" stroke-width="2">
+                  <line x1="150" y1="128" x2="150" y2="134"/><line x1="150" y1="266" x2="150" y2="272"/>
+                  <line x1="78" y1="200" x2="84" y2="200"/><line x1="216" y1="200" x2="222" y2="200"/>
+                </g>
+                <circle cx="150" cy="200" r="68" fill="url(#dial)"/>
+                <circle cx="150" cy="200" r="68" fill="url(#glass-sheen)"/>
+                <g fill="#5ec4b0">
+                  <rect x="148" y="138" width="4" height="12" rx="2"/><rect x="148" y="250" width="4" height="12" rx="2"/>
+                  <rect x="88" y="198" width="12" height="4" rx="2"/><rect x="200" y="198" width="12" height="4" rx="2"/>
+                </g>
+                <g fill="rgba(94,196,176,0.5)">
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(30 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(60 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(120 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(150 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(210 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(240 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(300 150 200)"/>
+                  <rect x="148.5" y="143" width="3" height="7" rx="1" transform="rotate(330 150 200)"/>
+                </g>
+                <line x1="150" y1="200" x2="150" y2="162" stroke="#f0ebe0" stroke-width="4" stroke-linecap="round"/>
+                <line x1="150" y1="200" x2="182" y2="184" stroke="#f0ebe0" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="150" y1="200" x2="130" y2="238" stroke="#5ec4b0" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="150" y1="200" x2="157" y2="172" stroke="#5ec4b0" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="150" cy="200" r="5" fill="#c8cdd4"/>
+                <circle cx="150" cy="200" r="2.5" fill="#5ec4b0"/>
+                <rect x="219" y="194" width="12" height="12" rx="3" fill="url(#case-grad)"/>
+                <rect x="118" y="237" width="64" height="88" rx="6" fill="url(#bracelet-top)"/>
+                <rect x="122" y="240" width="56" height="82" rx="4" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                <line x1="118" y1="257" x2="182" y2="257" stroke="rgba(0,0,0,0.2)" stroke-width="1.5"/>
+                <line x1="118" y1="277" x2="182" y2="277" stroke="rgba(0,0,0,0.2)" stroke-width="1.5"/>
+                <line x1="118" y1="297" x2="182" y2="297" stroke="rgba(0,0,0,0.2)" stroke-width="1.5"/>
+                <ellipse cx="150" cy="355" rx="75" ry="10" fill="rgba(0,0,0,0.5)"/>
+                <text x="150" y="193" text-anchor="middle" font-family="Georgia,serif" font-size="7.5" font-style="italic" fill="rgba(94,196,176,0.6)" letter-spacing="1.5">ATELIER</text>
+                <text x="150" y="214" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="rgba(240,235,224,0.4)" letter-spacing="3">VI</text>
+              </svg>
+            </div>
+            <div class="product-overlay"><button class="overlay-btn">Aperçu rapide</button></div>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Horlogerie</p>
+            <h3 class="product-name">Montre Atelier VI</h3>
+            <div class="product-rating" aria-label="Note: 4 sur 5">
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star empty" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <span class="rating-count">(74)</span>
+            </div>
+            <p class="product-desc">Mouvement automatique suisse. Boîtier 40 mm en acier satiné. Verre saphir anti-reflets.</p>
+            <div class="product-footer">
+              <p class="product-price"><span class="old-price">406 600 FCFA</span>325 200 <small style="font-size:0.65em;opacity:0.7">FCFA</small></p>
+              <button class="btn-buy">Acheter maintenant <svg style="width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 3 : Eau de Parfum Nuit -->
+        <article class="product-card reveal">
+          <div class="product-img">
+            <div class="product-img-inner">
+              <svg class="product-illustration" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bg3a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1208"/><stop offset="100%" stop-color="#2a1e0e"/></linearGradient>
+                  <linearGradient id="bottle-body" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(40,28,12,0.9)"/><stop offset="35%" stop-color="rgba(80,56,24,0.85)"/><stop offset="65%" stop-color="rgba(80,56,24,0.85)"/><stop offset="100%" stop-color="rgba(30,20,8,0.95)"/></linearGradient>
+                  <linearGradient id="bottle-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="rgba(140,90,30,0.7)"/><stop offset="50%" stop-color="rgba(100,65,15,0.6)"/><stop offset="100%" stop-color="rgba(60,38,10,0.8)"/></linearGradient>
+                  <linearGradient id="cap-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8cc7a"/><stop offset="50%" stop-color="#c9a259"/><stop offset="100%" stop-color="#9a7030"/></linearGradient>
+                  <linearGradient id="neck-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(30,20,8,0.9)"/><stop offset="50%" stop-color="rgba(90,62,22,0.8)"/><stop offset="100%" stop-color="rgba(30,20,8,0.9)"/></linearGradient>
+                  <linearGradient id="sheen3" x1="0.15" y1="0" x2="0.35" y2="1"><stop offset="0%" stop-color="rgba(255,220,140,0.35)"/><stop offset="100%" stop-color="rgba(255,220,140,0)"/></linearGradient>
+                  <filter id="shadow3"><feDropShadow dx="8" dy="20" stdDeviation="16" flood-color="#000" flood-opacity="0.7"/></filter>
+                  <filter id="glow3"><feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                </defs>
+                <rect width="300" height="400" fill="url(#bg3a)"/>
+                <ellipse cx="155" cy="220" rx="100" ry="130" fill="rgba(180,110,20,0.08)" filter="url(#glow3)"/>
+                <ellipse cx="160" cy="348" rx="65" ry="10" fill="rgba(0,0,0,0.6)"/>
+                <rect x="122" y="90" width="68" height="52" rx="6" fill="url(#cap-grad)" filter="url(#shadow3)"/>
+                <rect x="126" y="93" width="36" height="6" rx="2" fill="rgba(255,245,190,0.5)"/>
+                <line x1="122" y1="116" x2="190" y2="116" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+                <rect x="130" y="138" width="52" height="10" rx="3" fill="url(#cap-grad)"/>
+                <path d="M136 148 Q128 158 118 170 L118 195 Q118 200 124 200 L188 200 Q194 200 194 195 L194 170 Q184 158 176 148 Z" fill="url(#neck-grad)"/>
+                <path d="M136 148 Q128 158 118 170 L118 195 Q118 200 124 200 L188 200 Q194 200 194 195 L194 170 Q184 158 176 148 Z" fill="url(#sheen3)"/>
+                <rect x="98" y="198" width="116" height="140" rx="10" fill="url(#bottle-body)" filter="url(#shadow3)"/>
+                <rect x="104" y="220" width="104" height="110" rx="6" fill="url(#bottle-fill)"/>
+                <rect x="104" y="200" width="34" height="136" fill="url(#sheen3)"/>
+                <rect x="168" y="200" width="18" height="136" fill="rgba(255,220,140,0.08)"/>
+                <rect x="112" y="235" width="88" height="70" rx="4" fill="rgba(10,8,3,0.6)" stroke="rgba(201,162,89,0.4)" stroke-width="1"/>
+                <line x1="116" y1="249" x2="196" y2="249" stroke="rgba(201,162,89,0.3)" stroke-width="0.8"/>
+                <line x1="116" y1="296" x2="196" y2="296" stroke="rgba(201,162,89,0.3)" stroke-width="0.8"/>
+                <text x="156" y="263" text-anchor="middle" font-family="Georgia,serif" font-size="7" letter-spacing="3" fill="rgba(201,162,89,0.85)">EAU DE PARFUM</text>
+                <text x="156" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-style="italic" fill="rgba(240,235,224,0.9)" letter-spacing="1">Nuit</text>
+                <text x="156" y="293" text-anchor="middle" font-family="Georgia,serif" font-size="7" letter-spacing="2" fill="rgba(201,162,89,0.6)">100 ml</text>
+                <circle cx="220" cy="160" r="3" fill="rgba(201,162,89,0.25)"/>
+                <circle cx="228" cy="140" r="1.8" fill="rgba(201,162,89,0.18)"/>
+                <circle cx="82" cy="175" r="2.5" fill="rgba(201,162,89,0.2)"/>
+              </svg>
+            </div>
+            <div class="product-overlay"><button class="overlay-btn">Aperçu rapide</button></div>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Parfumerie</p>
+            <h3 class="product-name">Eau de Parfum Nuit</h3>
+            <div class="product-rating" aria-label="Note: 4 sur 5">
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star empty" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <span class="rating-count">(211)</span>
+            </div>
+            <p class="product-desc">Notes de oud, ambregris et bois de santal. Flacon artisanal 100 ml. Longue tenue garantie.</p>
+            <div class="product-footer">
+              <p class="product-price">114 800 <small style="font-size:0.65em;opacity:0.7">FCFA</small></p>
+              <button class="btn-buy">Acheter maintenant <svg style="width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produit 4 : Collier Constellation -->
+        <article class="product-card reveal">
+          <span class="badge">Exclusif</span>
+          <div class="product-img">
+            <div class="product-img-inner">
+              <svg class="product-illustration" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="bg4a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a0e1a"/><stop offset="100%" stop-color="#151830"/></linearGradient>
+                  <radialGradient id="gem-main" cx="35%" cy="30%" r="60%"><stop offset="0%" stop-color="#c8b8f0"/><stop offset="50%" stop-color="#8b6fd4"/><stop offset="100%" stop-color="#4a2a8a"/></radialGradient>
+                  <radialGradient id="gem-facet" cx="25%" cy="20%" r="70%"><stop offset="0%" stop-color="rgba(255,255,255,0.9)"/><stop offset="100%" stop-color="rgba(255,255,255,0)"/></radialGradient>
+                  <linearGradient id="chain-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#e8cc7a"/><stop offset="50%" stop-color="#f5e0a0"/><stop offset="100%" stop-color="#c9a259"/></linearGradient>
+                  <linearGradient id="pendant-metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0d890"/><stop offset="100%" stop-color="#b8902a"/></linearGradient>
+                  <filter id="gemglow"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  <filter id="shadow4"><feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.6"/></filter>
+                </defs>
+                <rect width="300" height="400" fill="url(#bg4a)"/>
+                <ellipse cx="150" cy="230" rx="80" ry="80" fill="rgba(139,111,212,0.12)" filter="url(#gemglow)"/>
+                <path d="M60 95 Q55 140 65 170 Q80 205 100 225 Q118 242 132 252" fill="none" stroke="url(#chain-grad)" stroke-width="2.5" stroke-linecap="round"/>
+                <g fill="none" stroke="url(#chain-grad)" stroke-width="2">
+                  <ellipse cx="63" cy="108" rx="5" ry="3" transform="rotate(-20 63 108)"/>
+                  <ellipse cx="63" cy="120" rx="5" ry="3" transform="rotate(15 63 120)"/>
+                  <ellipse cx="65" cy="133" rx="5" ry="3" transform="rotate(-10 65 133)"/>
+                  <ellipse cx="70" cy="146" rx="5" ry="3" transform="rotate(20 70 146)"/>
+                  <ellipse cx="78" cy="158" rx="5" ry="3" transform="rotate(-15 78 158)"/>
+                  <ellipse cx="88" cy="170" rx="5" ry="3" transform="rotate(10 88 170)"/>
+                  <ellipse cx="99" cy="182" rx="5" ry="3" transform="rotate(-20 99 182)"/>
+                  <ellipse cx="112" cy="196" rx="5" ry="3" transform="rotate(15 112 196)"/>
+                  <ellipse cx="122" cy="208" rx="5" ry="3" transform="rotate(-10 122 208)"/>
+                  <ellipse cx="132" cy="220" rx="5" ry="3" transform="rotate(5 132 220)"/>
+                </g>
+                <path d="M240 95 Q245 140 235 170 Q220 205 200 225 Q182 242 168 252" fill="none" stroke="url(#chain-grad)" stroke-width="2.5" stroke-linecap="round"/>
+                <g fill="none" stroke="url(#chain-grad)" stroke-width="2">
+                  <ellipse cx="237" cy="108" rx="5" ry="3" transform="rotate(20 237 108)"/>
+                  <ellipse cx="237" cy="120" rx="5" ry="3" transform="rotate(-15 237 120)"/>
+                  <ellipse cx="235" cy="133" rx="5" ry="3" transform="rotate(10 235 133)"/>
+                  <ellipse cx="230" cy="146" rx="5" ry="3" transform="rotate(-20 230 146)"/>
+                  <ellipse cx="222" cy="158" rx="5" ry="3" transform="rotate(15 222 158)"/>
+                  <ellipse cx="212" cy="170" rx="5" ry="3" transform="rotate(-10 212 170)"/>
+                  <ellipse cx="201" cy="182" rx="5" ry="3" transform="rotate(20 201 182)"/>
+                  <ellipse cx="188" cy="196" rx="5" ry="3" transform="rotate(-15 188 196)"/>
+                  <ellipse cx="178" cy="208" rx="5" ry="3" transform="rotate(10 178 208)"/>
+                  <ellipse cx="168" cy="220" rx="5" ry="3" transform="rotate(-5 168 220)"/>
+                </g>
+                <rect x="136" y="88" width="28" height="14" rx="5" fill="url(#pendant-metal)"/>
+                <rect x="140" y="91" width="20" height="8" rx="3" fill="rgba(0,0,0,0.2)"/>
+                <path d="M132 252 L128 260 L150 285 L172 260 L168 252 Z" fill="url(#pendant-metal)" filter="url(#shadow4)"/>
+                <circle cx="140" cy="254" r="3" fill="url(#pendant-metal)"/>
+                <circle cx="160" cy="254" r="3" fill="url(#pendant-metal)"/>
+                <circle cx="138" cy="272" r="3" fill="url(#pendant-metal)"/>
+                <circle cx="162" cy="272" r="3" fill="url(#pendant-metal)"/>
+                <polygon points="150,258 168,264 168,278 150,284 132,278 132,264" fill="url(#gem-main)" filter="url(#gemglow)"/>
+                <polygon points="150,258 168,264 150,271" fill="rgba(255,255,255,0.2)"/>
+                <polygon points="150,258 132,264 150,271" fill="rgba(255,255,255,0.08)"/>
+                <polygon points="150,271 168,264 168,278" fill="rgba(139,111,212,0.5)"/>
+                <polygon points="150,271 132,264 132,278" fill="rgba(139,111,212,0.4)"/>
+                <polygon points="150,284 168,278 150,271" fill="rgba(74,42,138,0.6)"/>
+                <polygon points="150,284 132,278 150,271" fill="rgba(74,42,138,0.5)"/>
+                <ellipse cx="143" cy="263" rx="6" ry="4" fill="url(#gem-facet)" opacity="0.8"/>
+                <circle cx="148" cy="256" r="3" fill="rgba(220,220,240,0.9)" filter="url(#gemglow)"/>
+                <circle cx="153" cy="256" r="2.5" fill="rgba(220,220,240,0.85)" filter="url(#gemglow)"/>
+                <circle cx="130" cy="266" r="2.5" fill="rgba(220,220,240,0.8)"/>
+                <circle cx="170" cy="266" r="2.5" fill="rgba(220,220,240,0.8)"/>
+                <g fill="rgba(255,255,255,0.7)" filter="url(#gemglow)">
+                  <polygon points="150,246 152,252 150,258 148,252"/>
+                  <polygon points="122,271 128,269 134,271 128,273"/>
+                  <polygon points="178,271 172,269 166,271 172,273"/>
+                </g>
+                <ellipse cx="150" cy="365" rx="55" ry="7" fill="rgba(0,0,0,0.45)"/>
+                <text x="150" y="358" text-anchor="middle" font-family="Georgia,serif" font-size="7.5" font-style="italic" fill="rgba(201,162,89,0.55)" letter-spacing="2">CONSTELLATION</text>
+              </svg>
+            </div>
+            <div class="product-overlay"><button class="overlay-btn">Aperçu rapide</button></div>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Joaillerie</p>
+            <h3 class="product-name">Collier Constellation</h3>
+            <div class="product-rating" aria-label="Note: 5 sur 5">
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <svg class="star" viewBox="0 0 12 12"><polygon points="6,1 7.8,4.6 12,5.2 9,8.1 9.7,12 6,10.1 2.3,12 3,8.1 0,5.2 4.2,4.6"/></svg>
+              <span class="rating-count">(57)</span>
+            </div>
+            <p class="product-desc">Or 18 carats et diamants taille brillant. Chaîne 45 cm ajustable. Écrin cadeau inclus.</p>
+            <div class="product-footer">
+              <p class="product-price">813 400 <small style="font-size:0.65em;opacity:0.7">FCFA</small></p>
+              <button class="btn-buy">Acheter maintenant <svg style="width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       BANNIÈRE CTA
+  ============================================================ -->
+  <section class="cta-banner" id="cta">
+    <div class="cta-banner-bg"></div>
+    <div class="container">
+      <div class="cta-banner-content reveal">
+        <p class="section-eyebrow">— Notre promesse —</p>
+        <h2 class="cta-banner-title">Chaque pièce raconte <em>une histoire</em></h2>
+        <p class="cta-banner-text">
+          Chez Maison Élite, nous travaillons directement avec des artisans passionnés
+          pour vous offrir des créations d'exception. Livraison offerte dès 98 400 FCFA d'achat,
+          retours gratuits sous 30 jours.
+        </p>
+        <a href="#produits" class="btn-primary">Découvrir toutes les collections</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       NEWSLETTER
+  ============================================================ -->
+  <section class="newsletter" id="contact">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text reveal">
+          <p class="section-eyebrow">— Restez informé(e) —</p>
+          <h2 class="newsletter-title">Accès <em>en avant-première</em></h2>
+          <p class="newsletter-subtitle">
+            Inscrivez-vous pour recevoir nos nouvelles collections,
+            offres exclusives et invitations privées avant tout le monde.
+          </p>
+        </div>
+        <div class="newsletter-form reveal">
+          <div class="form-row">
+            <input class="form-input" type="text" placeholder="Prénom" aria-label="Prénom" />
+            <input class="form-input" type="text" placeholder="Nom" aria-label="Nom" />
+          </div>
+          <input class="form-input" type="email" placeholder="Adresse e-mail" aria-label="Adresse e-mail" />
+          <button class="btn-primary" type="button" style="align-self:flex-start">
+            S'inscrire gratuitement
+            <svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <p class="form-note">En vous inscrivant, vous acceptez notre politique de confidentialité. Désabonnement en un clic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PIED DE PAGE
+  ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">Maison<span>·</span>Élite</a>
+          <p class="footer-desc">Boutique en ligne dédiée aux créations d'artisans d'exception. Luxe accessible, qualité irréprochable, livraison mondiale.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.79a8.18 8.18 0 0 0 4.78 1.52V6.85a4.85 4.85 0 0 1-1.01-.16z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#produits">Collections</a></li>
+            <li><a href="#produits">Nouveautés</a></li>
+            <li><a href="#cta">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aide & Service</h4>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Livraisons & Retours</a></li>
+            <li><a href="#">Suivi de commande</a></li>
+            <li><a href="#">Guide des tailles</a></li>
+            <li><a href="#">Programme fidélité</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Légal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">CGV</a></li>
+            <li><a href="#">Politique de confidentialité</a></li>
+            <li><a href="#">Gestion des cookies</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 Maison Élite — Tous droits réservés.</p>
+        <div class="payment-methods">
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">MC</span>
+          <span class="payment-badge">Amex</span>
+          <span class="payment-badge">PayPal</span>
+          <span class="payment-badge">Orange Money</span>
+        </div>
+        <nav class="footer-legal">
+          <a href="#">Confidentialité</a>
+          <a href="#">CGV</a>
+          <a href="#">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    /* Header scroll */
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    /* Hamburger */
+    const hamburger  = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    /* Reveal au scroll */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const delay = entry.target.closest('.products-grid')
+            ? Array.from(entry.target.parentElement.children).indexOf(entry.target) * 100 : 0;
+          setTimeout(() => entry.target.classList.add('visible'), delay);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* Ripple */
+    document.querySelectorAll('.btn-buy, .btn-primary').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const ripple = document.createElement('span');
+        const rect = this.getBoundingClientRect();
+        ripple.style.cssText = `position:absolute;border-radius:50%;background:rgba(255,255,255,0.25);width:120px;height:120px;top:${e.clientY-rect.top-60}px;left:${e.clientX-rect.left-60}px;transform:scale(0);animation:ripple 0.5s ease forwards;pointer-events:none;`;
+        this.style.position = 'relative';
+        this.style.overflow = 'hidden';
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 600);
+      });
+    });
+    const s = document.createElement('style');
+    s.textContent = '@keyframes ripple{to{transform:scale(2.5);opacity:0}}';
+    document.head.appendChild(s);
+  </script>
+
+</body>
+</html>
